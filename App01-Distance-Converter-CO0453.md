@@ -39,7 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![ConsoleAppProject/App01/Class diagram stage 1.png] (ConsoleAppProject/App01/Classdiagramstage1.png)
+![ConsoleAppProject/App01/Class diagram stage 1.png] (https://github.com/Viniamaral1/ViniciusCO0453/blob/7c49559f70a0ed8de8207b15460bf16d19303264/ConsoleAppProject%2FApp01%2FClass%20diagram%20stage%201.png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
