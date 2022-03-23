@@ -55,9 +55,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
+   
+![image](https://user-images.githubusercontent.com/91599001/159807082-754c11d5-8a47-4eb9-865f-b7c4bfc13b0f.png)
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
@@ -68,7 +69,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     
 ### BMI Chart Used
 
-![image](https://user-images.githubusercontent.com/91599001/159807018-d439f9c2-919e-4fb1-b585-8975d6b241b7.png)
+
 
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -76,16 +77,22 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23076923076923  | the conversion works |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.836686390532545 | the conversion worked but different result |
+
+<img width="674" alt="test 2 completed" src="https://user-images.githubusercontent.com/91599001/159807657-ac7dc0c1-c0b7-49cf-8fd0-378193e93cd3.png">
+
+<img width="664" alt="test 3" src="https://user-images.githubusercontent.com/91599001/159807692-4fcbc74e-2b07-4544-b7eb-3c43560aa55c.png">
+
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Offer a better option to inform the result
+2. Add for example a quick instruction of the converting value (as people are not using the same system worldwide)
+3. Add a option that converts for to a different system for example for Pound to KG
+4. As extension we could offer a type of assistance to the user like a option " for more details access this page"
+5. Add more question to determinate if the person is actually underweight, overweight or obese (for example the body type)
