@@ -34,7 +34,14 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 <img width="915" alt="Class diagram" src="https://user-images.githubusercontent.com/91599001/159967287-b3b8cf8a-d134-4b34-9b41-e61c3b05570d.png">
 
-## Testing
+<u>Unfortunately by mistake l have deleted my work for app 3 as i am running out of time i took the screenshot in github from the deleted file</>
+<img width="960" alt="app 03 completed" src="https://user-images.githubusercontent.com/91599001/159980564-5aa82f6d-f1f8-426a-ae44-37f9c1a4adab.png">
+
+ 
+<img width="960" alt="app 3 part 2" src="https://user-images.githubusercontent.com/91599001/159980574-7db3249d-cdaf-4ae6-ba34-b96c384adf43.png">
+<img width="960" alt="app 3 part 3" src="https://user-images.githubusercontent.com/91599001/159980584-d3a53324-a246-4f06-9f19-448233424082.png">
+<img width="960" alt="app 3 part 4" src="https://user-images.githubusercontent.com/91599001/159980602-f9d9b026-6eb8-4e5c-9f3f-a92510be814c.png">
+
 
 ### Console Screen Shot
 <img width="576" alt="test1" src="https://user-images.githubusercontent.com/91599001/159967051-3d68a4f0-2d12-4e7c-99d4-6357d7c00af3.png">
