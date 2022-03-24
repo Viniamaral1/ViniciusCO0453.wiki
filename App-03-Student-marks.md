@@ -27,7 +27,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
+<img width="915" alt="Class diagram" src="https://user-images.githubusercontent.com/91599001/159967287-b3b8cf8a-d134-4b34-9b41-e61c3b05570d.png">
+
 ## Testing
 
 ### Console Screen Shot
@@ -35,16 +36,14 @@ The first version of this application will allow a tutor to enter a single mark 
 <img width="576" alt="test completed" src="https://user-images.githubusercontent.com/91599001/159967072-086c4b69-ca6a-4fbc-9cad-f8ff839f0bc8.png">
 <img width="576" alt="test3" src="https://user-images.githubusercontent.com/91599001/159967097-c2022b82-93a9-496c-ba57-b4c6985b9b44.png">
 
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A option to show the names a select the student
+2. I had to add a new class apart for Student called Student.cs
+3. option to re-edit the mark 
+4. A option to confirm if the details added are correct
+5. Add the program that the student is enrolled in (i did try to added but it did not work)
