@@ -24,7 +24,12 @@ The first version of this application will allow a tutor to enter a single mark 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 ## Design
+
+
 ### UML: Use Case Diagram
+
+<img width="914" alt="diagram" src="https://user-images.githubusercontent.com/91599001/159975381-39a9cc8e-c0bb-4cc3-83aa-1658d4babc8c.png">
+
 *to be inserted by the student*
 ### UML: Class Diagram 
 <img width="915" alt="Class diagram" src="https://user-images.githubusercontent.com/91599001/159967287-b3b8cf8a-d134-4b34-9b41-e61c3b05570d.png">
